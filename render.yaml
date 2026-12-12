@@ -1,0 +1,8 @@
+# Render Blueprint: static academic homepage (no build step)
+services:
+  - type: web
+    name: kyungso-kim-homepage
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: .
+    autoDeployTrigger: commit
