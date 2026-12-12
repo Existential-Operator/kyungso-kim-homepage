@@ -1,7 +1,7 @@
 # Render Blueprint: static academic homepage (no build step)
 services:
   - type: web
-    name: kyungso-kim-homepage
+    name: the_existential_operator
     runtime: static
     buildCommand: "true"
     staticPublishPath: .
